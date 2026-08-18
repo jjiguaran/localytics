@@ -1,0 +1,43 @@
+{
+  "description": "Localytics-style mobile marketing raw event stream for a churn prediction service. Candidates engineer RFM (Recency, Frequency, Monetary) features from these events; those features become training data.",
+  "industry": "mobile marketing / app engagement (Localytics-like)",
+  "as_of_timestamp": "2024-06-01T12:00:00Z",
+  "as_of_note": "Use this observation timestamp when computing recency and lookback windows (e.g. last 30 / 90 days).",
+  "dataset": {
+    "file": "events.json",
+    "rows": 800,
+    "format": "JSON array of event objects",
+    "description": "Single sample file of raw events only. No precomputed features or separate customer table."
+  },
+  "fields": {
+    "event_id": "Unique event identifier",
+    "customer_id": "Customer who generated the event",
+    "event_type": "session | purchase | push_sent | push_open | in_app_event | campaign_click | support_ticket",
+    "timestamp": "Event time (ISO-8601 UTC)",
+    "properties": "Event-specific payload (see event_types)"
+  },
+  "event_types": {
+    "session": { "properties": { "duration_sec": "Session length in seconds" } },
+    "purchase": { "properties": { "amount_usd": "Purchase amount in USD" } },
+    "push_sent": { "properties": { "campaign_id": "Push campaign id" } },
+    "push_open": { "properties": { "campaign_id": "Push campaign id" } },
+    "in_app_event": { "properties": { "event_name": "Tracked in-app action name" } },
+    "campaign_click": { "properties": { "campaign_id": "Campaign / deep-link id" } },
+    "support_ticket": { "properties": { "category": "billing | bug | account | other" } }
+  },
+  "feature_engineering_expectation": {
+    "required": "Engineer RFM features from raw events: Recency, Frequency, Monetary. Use as_of_timestamp for windows.",
+    "suggested_rfm": {
+      "recency": "Days since last meaningful activity (e.g. last session) relative to as_of_timestamp",
+      "frequency": "Count of sessions (or equivalent activity) in chosen lookback windows (e.g. 30d / 90d)",
+      "monetary": "Purchase count and/or revenue in a chosen lookback window (e.g. 90d)"
+    },
+    "optional": "You may add engagement-derived features (push open rate, campaign clicks, support volume, etc.) if you justify them."
+  },
+  "notes": [
+    "Raw events only; pre-aggregated feature tables are intentionally not provided.",
+    "Feature engineering (raw events -> RFM training table) is part of the assignment.",
+    "This 800-row / 80-customer sample is intentionally too small to train or evaluate on directly. Candidates are expected to write a reproducible script that generates additional synthetic customers/events preserving the sample's statistical structure (event mix, timing, amounts) before training at scale.",
+    "No profile/demographic fields are provided. Candidates may synthesize segment attributes (plan tier, acquisition channel, region, etc.) as part of their data-generation script to support a meaningful bias/fairness check, as long as they're documented as synthetic."
+  ]
+}
