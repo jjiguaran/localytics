@@ -1,0 +1,55 @@
+{
+  "training_date": "2026-08-22T04:39:30.799261+00:00",
+  "completed_at": "2026-08-22T04:39:43.756612+00:00",
+  "model_size_bytes": 282893,
+  "baseline_model_size_bytes": 2988,
+  "training_source": "s3://mlpipelinestack-mldatabucketf2b60cf7-kusfo0duiwuz/data/features.csv",
+  "output_dir": "s3://mlpipelinestack-mldatabucketf2b60cf7-kusfo0duiwuz/models/churn/20260822T043929Z",
+  "segments_source": "s3://mlpipelinestack-mldatabucketf2b60cf7-kusfo0duiwuz/data/customer_segments.csv",
+  "dataset": {
+    "customers": 1080,
+    "features": 27,
+    "base_churn_rate": 0.2759259259259259
+  },
+  "split": {
+    "test_fraction": 0.2,
+    "train_customers": 864,
+    "test_customers": 216
+  },
+  "feature_columns": [
+    "days_since_last_activity",
+    "days_since_last_session",
+    "tenure_days",
+    "distinct_active_days",
+    "total_events_all",
+    "sessions_30d",
+    "activity_events_30d",
+    "sessions_90d",
+    "activity_events_90d",
+    "sessions_180d",
+    "activity_events_180d",
+    "purchases_30d",
+    "revenue_30d",
+    "purchases_90d",
+    "revenue_90d",
+    "purchases_180d",
+    "revenue_180d",
+    "purchases_all",
+    "revenue_all",
+    "avg_purchase_amt",
+    "push_sent",
+    "push_opened",
+    "push_open_rate",
+    "campaign_clicks",
+    "in_app_events",
+    "support_tickets",
+    "avg_session_dur_sec"
+  ],
+  "python": "3.11.16",
+  "versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.0",
+    "xgboost": "2.1.4"
+  }
+}

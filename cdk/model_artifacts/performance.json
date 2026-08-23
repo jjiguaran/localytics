@@ -1,0 +1,35 @@
+{
+  "selection_metric": "roc_auc",
+  "best_mean_cv_roc_auc": 0.7688482607227287,
+  "xgboost": {
+    "n": 216,
+    "base_churn_rate": 0.2777777777777778,
+    "accuracy": 0.7361111111111112,
+    "precision": 0.5319148936170213,
+    "recall": 0.4166666666666667,
+    "f1": 0.4672897196261682,
+    "roc_auc": 0.7351495726495726,
+    "pr_auc": 0.5407730443480354,
+    "log_loss": 0.5177658387222042,
+    "targeting_top_fraction": 0.2,
+    "targeting_precision": 0.5581395348837209,
+    "targeting_recall": 0.4,
+    "targeting_lift": 2.009302325581395
+  },
+  "baseline": {
+    "n": 216,
+    "base_churn_rate": 0.2777777777777778,
+    "accuracy": 0.6157407407407407,
+    "precision": 0.3883495145631068,
+    "recall": 0.6666666666666666,
+    "f1": 0.49079754601226994,
+    "roc_auc": 0.7100427350427351,
+    "pr_auc": 0.4697941087244625,
+    "log_loss": 0.6370588971586933,
+    "targeting_top_fraction": 0.2,
+    "targeting_precision": 0.4418604651162791,
+    "targeting_recall": 0.31666666666666665,
+    "targeting_lift": 1.5906976744186045
+  },
+  "note": "xgboost evaluated after refit on the whole training split; baseline from the baseline logistic regression."
+}

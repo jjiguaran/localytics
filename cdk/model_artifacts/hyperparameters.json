@@ -1,0 +1,27 @@
+{
+  "model": "xgboost.XGBClassifier",
+  "objective": "binary:logistic",
+  "best_hyperparameters": {
+    "subsample": 1.0,
+    "scale_pos_weight": 1.0,
+    "n_estimators": 300,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "gamma": 0.5,
+    "colsample_bytree": 0.7
+  },
+  "random_search": {
+    "metric": "roc_auc (mean stratified CV)",
+    "trials": 20,
+    "cv_folds": 5,
+    "seed": 42,
+    "best_mean_cv_roc_auc": 0.7688482607227287
+  },
+  "baseline": {
+    "model": "logistic_regression",
+    "class_weight": "balanced",
+    "imputer": "median",
+    "scaler": "standard"
+  }
+}

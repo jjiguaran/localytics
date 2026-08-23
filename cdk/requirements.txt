@@ -1,0 +1,4 @@
+aws-cdk-lib>=2.100.0,<3.0.0
+constructs>=10.0.0,<11.0.0
+# Client-side SDK used by src/run_sagemaker_job.py to submit Processing jobs.
+sagemaker>=2.200,<3.0.0

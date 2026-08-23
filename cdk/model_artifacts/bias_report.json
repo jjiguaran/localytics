@@ -1,0 +1,277 @@
+{
+  "targeting_fraction": 0.2,
+  "overall": {
+    "n_test": 216,
+    "segments_matched": 216,
+    "n_top_campaign": 43,
+    "roc_auc": 0.7351495726495726,
+    "recall_at_top": 0.4
+  },
+  "min_group_n": 30,
+  "auc_gap_threshold": -0.05,
+  "recall_gap_threshold": -0.1,
+  "attributes": [
+    "plan_tier",
+    "acquisition_channel",
+    "region",
+    "is_synthetic"
+  ],
+  "groups": [
+    {
+      "attribute": "plan_tier",
+      "group": "enterprise",
+      "n": 50,
+      "base_churn_rate": 0.24,
+      "roc_auc": 0.6600877192982456,
+      "pr_auc": 0.4426869232903715,
+      "selection_rate": 0.18,
+      "recall_at_top": 0.25,
+      "auc_gap": -0.07506185335132698,
+      "recall_gap": -0.15000000000000002,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "auc_gap -0.075 (<= -0.050)",
+        "recall_gap -0.150 (<= -0.100)"
+      ]
+    },
+    {
+      "attribute": "plan_tier",
+      "group": "free",
+      "n": 98,
+      "base_churn_rate": 0.2653061224489796,
+      "roc_auc": 0.7863247863247863,
+      "pr_auc": 0.575302255345991,
+      "selection_rate": 0.1836734693877551,
+      "recall_at_top": 0.4230769230769231,
+      "auc_gap": 0.051175213675213715,
+      "recall_gap": 0.02307692307692305,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "plan_tier",
+      "group": "pro",
+      "n": 68,
+      "base_churn_rate": 0.3235294117647059,
+      "roc_auc": 0.7124505928853755,
+      "pr_auc": 0.6017328895030837,
+      "selection_rate": 0.23529411764705882,
+      "recall_at_top": 0.45454545454545453,
+      "auc_gap": -0.022698979764197103,
+      "recall_gap": 0.05454545454545451,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "acquisition_channel",
+      "group": "organic",
+      "n": 89,
+      "base_churn_rate": 0.2808988764044944,
+      "roc_auc": 0.760625,
+      "pr_auc": 0.6142735548275445,
+      "selection_rate": 0.15730337078651685,
+      "recall_at_top": 0.4,
+      "auc_gap": 0.025475427350427404,
+      "recall_gap": 0.0,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "acquisition_channel",
+      "group": "paid",
+      "n": 63,
+      "base_churn_rate": 0.31746031746031744,
+      "roc_auc": 0.7406976744186047,
+      "pr_auc": 0.6036267371010018,
+      "selection_rate": 0.23809523809523808,
+      "recall_at_top": 0.45,
+      "auc_gap": 0.005548101769032088,
+      "recall_gap": 0.04999999999999999,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "acquisition_channel",
+      "group": "partner",
+      "n": 20,
+      "base_churn_rate": 0.2,
+      "roc_auc": 0.59375,
+      "pr_auc": 0.4431818181818182,
+      "selection_rate": 0.25,
+      "recall_at_top": 0.25,
+      "auc_gap": -0.1413995726495726,
+      "recall_gap": -0.15000000000000002,
+      "insufficient_data": true,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "acquisition_channel",
+      "group": "referral",
+      "n": 44,
+      "base_churn_rate": 0.25,
+      "roc_auc": 0.7382920110192839,
+      "pr_auc": 0.46035499986726247,
+      "selection_rate": 0.20454545454545456,
+      "recall_at_top": 0.36363636363636365,
+      "auc_gap": 0.0031424383697112868,
+      "recall_gap": -0.036363636363636376,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "region",
+      "group": "apac",
+      "n": 51,
+      "base_churn_rate": 0.17647058823529413,
+      "roc_auc": 0.716931216931217,
+      "pr_auc": 0.3407845966669496,
+      "selection_rate": 0.058823529411764705,
+      "recall_at_top": 0.1111111111111111,
+      "auc_gap": -0.018218355718355617,
+      "recall_gap": -0.2888888888888889,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "recall_gap -0.289 (<= -0.100)"
+      ]
+    },
+    {
+      "attribute": "region",
+      "group": "europe",
+      "n": 48,
+      "base_churn_rate": 0.2708333333333333,
+      "roc_auc": 0.6505494505494505,
+      "pr_auc": 0.47709769542348734,
+      "selection_rate": 0.2708333333333333,
+      "recall_at_top": 0.46153846153846156,
+      "auc_gap": -0.08460012210012213,
+      "recall_gap": 0.06153846153846154,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "auc_gap -0.085 (<= -0.050)"
+      ]
+    },
+    {
+      "attribute": "region",
+      "group": "latam",
+      "n": 23,
+      "base_churn_rate": 0.34782608695652173,
+      "roc_auc": 0.9,
+      "pr_auc": 0.851923076923077,
+      "selection_rate": 0.13043478260869565,
+      "recall_at_top": 0.375,
+      "auc_gap": 0.16485042735042743,
+      "recall_gap": -0.025000000000000022,
+      "insufficient_data": true,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "region",
+      "group": "north_america",
+      "n": 94,
+      "base_churn_rate": 0.3191489361702128,
+      "roc_auc": 0.7411458333333333,
+      "pr_auc": 0.5992522719042331,
+      "selection_rate": 0.2553191489361702,
+      "recall_at_top": 0.4666666666666667,
+      "auc_gap": 0.00599626068376069,
+      "recall_gap": 0.06666666666666665,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "is_synthetic",
+      "group": "False",
+      "n": 19,
+      "base_churn_rate": 0.3157894736842105,
+      "roc_auc": 0.641025641025641,
+      "pr_auc": 0.5236263736263737,
+      "selection_rate": 0.15789473684210525,
+      "recall_at_top": 0.16666666666666666,
+      "auc_gap": -0.09412393162393162,
+      "recall_gap": -0.23333333333333336,
+      "insufficient_data": true,
+      "flagged": false,
+      "flag_reasons": []
+    },
+    {
+      "attribute": "is_synthetic",
+      "group": "True",
+      "n": 197,
+      "base_churn_rate": 0.27411167512690354,
+      "roc_auc": 0.7466977466977468,
+      "pr_auc": 0.5504276359598075,
+      "selection_rate": 0.20304568527918782,
+      "recall_at_top": 0.42592592592592593,
+      "auc_gap": 0.011548174048174209,
+      "recall_gap": 0.025925925925925908,
+      "insufficient_data": false,
+      "flagged": false,
+      "flag_reasons": []
+    }
+  ],
+  "flagged_groups": [
+    {
+      "attribute": "plan_tier",
+      "group": "enterprise",
+      "n": 50,
+      "base_churn_rate": 0.24,
+      "roc_auc": 0.6600877192982456,
+      "pr_auc": 0.4426869232903715,
+      "selection_rate": 0.18,
+      "recall_at_top": 0.25,
+      "auc_gap": -0.07506185335132698,
+      "recall_gap": -0.15000000000000002,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "auc_gap -0.075 (<= -0.050)",
+        "recall_gap -0.150 (<= -0.100)"
+      ]
+    },
+    {
+      "attribute": "region",
+      "group": "apac",
+      "n": 51,
+      "base_churn_rate": 0.17647058823529413,
+      "roc_auc": 0.716931216931217,
+      "pr_auc": 0.3407845966669496,
+      "selection_rate": 0.058823529411764705,
+      "recall_at_top": 0.1111111111111111,
+      "auc_gap": -0.018218355718355617,
+      "recall_gap": -0.2888888888888889,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "recall_gap -0.289 (<= -0.100)"
+      ]
+    },
+    {
+      "attribute": "region",
+      "group": "europe",
+      "n": 48,
+      "base_churn_rate": 0.2708333333333333,
+      "roc_auc": 0.6505494505494505,
+      "pr_auc": 0.47709769542348734,
+      "selection_rate": 0.2708333333333333,
+      "recall_at_top": 0.46153846153846156,
+      "auc_gap": -0.08460012210012213,
+      "recall_gap": 0.06153846153846154,
+      "insufficient_data": false,
+      "flagged": true,
+      "flag_reasons": [
+        "auc_gap -0.085 (<= -0.050)"
+      ]
+    }
+  ]
+}
